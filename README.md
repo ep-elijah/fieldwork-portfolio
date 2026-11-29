@@ -1,6 +1,6 @@
 # Fieldwork
 
-A Roblox Studio architecture portfolio with nine project pages, exterior and interior views, and a 45-photo reference atlas.
+A Roblox Studio architecture portfolio with five project pages, exterior and interior views, and a 20-photo reference atlas.
 
 The site uses static HTML, CSS and JavaScript. GitHub Pages serves the repository root on the main branch. Open index.html in a browser for a local preview.
 
