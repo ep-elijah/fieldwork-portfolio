@@ -1,0 +1,95 @@
+:root {
+  color-scheme: dark;
+  --paper: #141817;
+  --card: #1c2220;
+  --ink: #f2eee2;
+  --forest: #232d29;
+  --line: #39443e;
+  --muted: #c1c8be;
+  --accent: #e8bd77;
+  --serif: "Palatino Linotype", Palatino, Georgia, serif;
+}
+
+body { background: var(--paper); }
+.site-header { background: var(--paper); }
+.header-inner { min-height: 82px; }
+.brand { font-family: var(--serif); font-size: 1.85rem; font-weight: 400; letter-spacing: -.055em; }
+.brand-mark i { background: #9eafa0; }
+.brand-mark i:nth-child(2) { background: var(--accent); }
+.site-header nav a, .site-footer { color: var(--muted); }
+.skip { background: var(--card); }
+a:focus-visible, button:focus-visible { outline-color: var(--accent); }
+
+.hero-wrap { padding-top: clamp(18px, 4vw, 48px); }
+.hero {
+  position: relative;
+  display: grid;
+  isolation: isolate;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: end;
+  min-height: clamp(475px, 60vw, 660px);
+  overflow: hidden;
+  border: 1px solid var(--line);
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, #101613 0%, #101613de 26%, #10161355 67%, transparent 100%),
+              linear-gradient(0deg, #101613cc, transparent 35%);
+}
+.hero-image { position: absolute; inset: 0; z-index: -2; aspect-ratio: auto; }
+.hero-image img { height: 100%; object-position: center 48%; }
+.hero-copy { padding: clamp(26px, 6vw, 78px); }
+.hero .kicker, .card .type, .project-intro .type { color: var(--accent); }
+.hero h1 { font-size: clamp(3.3rem, 8vw, 7.45rem); line-height: .95; }
+.hero p:not(.kicker) { max-width: 38ch; color: #f2eee2; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.action { background: var(--accent); color: #211b12; min-height: 48px; padding-inline: 18px; }
+.action:hover { background: #ffda9c; }
+.action-secondary { background: #17211ce8; color: var(--ink); border: 1px solid #88968b; }
+.action-secondary:hover { background: var(--forest); }
+
+.index { padding-block: clamp(54px, 9vw, 108px); }
+.index-top { border-bottom: 1px solid var(--line); padding-bottom: 24px; }
+.index-top p, .card p:last-child, .photo figcaption, .back, .text-link { color: var(--muted); }
+.projects { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 22px; }
+.card { transition: border-color .22s, background .22s; }
+.card:hover { background: #26302b; border-color: #8b9b8f; }
+.card-figure, .photo a { background: var(--forest); }
+.card-figure { aspect-ratio: 1.7; }
+.card-body { padding: clamp(17px, 2.7vw, 34px); }
+.card[href="gants-hill.html"] { grid-column: 1/-1; display: grid; grid-template-columns: 1.5fr 1fr; align-items: stretch; }
+.card[href="gants-hill.html"][hidden] { display: none; }
+.card[href="gants-hill.html"] .card-figure { height: 100%; min-height: 250px; }
+.card[href="gants-hill.html"] .card-body { align-self: center; }
+.filters button { border-color: #667469; }
+.filters button[aria-pressed=true] { background: var(--ink); color: #18201b; border-color: var(--ink); }
+.filters button:hover:not([aria-pressed=true]) { background: var(--forest); }
+.notes { background: #1a211e; }
+
+.project-intro { padding-block: clamp(34px, 6vw, 78px) 34px; }
+.project-intro .lead { color: var(--muted); }
+.photo-grid { gap: 24px; }
+.photo a { overflow: hidden; cursor: zoom-in; }
+.photo img { transition: transform .35s; }
+.photo a:hover img { transform: scale(1.025); }
+.photo figcaption { padding: 14px 0 16px; font-size: .96rem; }
+.photo figcaption strong { color: var(--ink); }
+.station-gallery .photo:first-child { grid-column: 1/-1; }
+.station-gallery .photo:first-child img { aspect-ratio: 2.1; object-position: center 46%; }
+.project-description { border-top: 1px solid var(--line); padding-top: 28px; }
+.atlas article { padding: 18px; }
+
+@media (max-width: 620px) {
+  .header-inner { min-height: 67px; }
+  .brand { font-size: 1.5rem; }
+  .hero { min-height: 535px; }
+  .hero::after { background: linear-gradient(0deg,#101613 4%,#101613ee 30%,#10161338 77%,transparent); }
+  .hero-image img { object-position: center 12%; }
+  .hero h1 { font-size: clamp(2.75rem, 11vw, 4.5rem); }
+  .projects, .card[href="gants-hill.html"] { grid-template-columns: minmax(0,1fr); }
+  .card[href="gants-hill.html"] .card-figure { min-height: 0; }
+  .station-gallery .photo:first-child img { aspect-ratio: 1.2; }
+}
