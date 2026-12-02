@@ -89,20 +89,7 @@ dialog img{width:auto;max-width:100%;max-height:calc(94vh - 60px);object-fit:con
 .hero-image{aspect-ratio:1.35}
 .hero-image img{position:absolute;inset:0}
 .other-projects a:last-child{text-align:right}
-.atlas{padding:56px 0 64px}
-.atlas-intro{padding-bottom:25px;border-bottom:1px solid var(--line)}
-.atlas h1{font-size:clamp(2.9rem,6vw,5.4rem);margin:0 0 11px}
-.atlas h2{font-size:clamp(1.9rem,4.2vw,2.9rem);margin:0 0 8px}
-.atlas section{padding:24px 0;border-bottom:1px solid var(--line)}
-.atlas .atlas-index{display:flex;flex-wrap:wrap;gap:8px 19px;margin-top:16px;justify-content:flex-start}
-.atlas .atlas-index a{text-decoration:underline;display:inline-block}
-.atlas p{margin:0 0 10px}
-.atlas .cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px;margin-top:14px}
-.atlas article{border:1px solid var(--line);background:var(--card);padding:13px 12px;overflow-wrap:anywhere}
-.atlas article h3{font:700 .95rem/1.35 var(--sans);letter-spacing:0;margin:0 0 9px}
-.atlas article p,.atlas article a{font-size:.9rem}
-@media(max-width:920px){.atlas .cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:620px){.atlas{padding:34px 0 45px}.atlas .cards{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-image img{height:100%;aspect-ratio:auto}.hero h1{font-size:clamp(2.85rem,10vw,3.5rem)}}
+@media(max-width:620px){.hero-image img{height:100%;aspect-ratio:auto}.hero h1{font-size:clamp(2.85rem,10vw,3.5rem)}}
 @media(max-width:360px){.header-inner{gap:.5rem}.header-inner nav{gap:.55rem}.header-inner nav a{font-size:.76rem}}
 .hero{grid-template-columns:minmax(0,.87fr) minmax(0,1.13fr)}
 .hero-image{min-width:0;min-height:0}
