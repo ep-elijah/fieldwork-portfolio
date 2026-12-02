@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <filter id="clarity" color-interpolation-filters="sRGB">
+    <feConvolveMatrix order="3" kernelMatrix="0 -.13 0 -.13 1.52 -.13 0 -.13 0"
+      divisor="1" edgeMode="duplicate" preserveAlpha="true"/>
+  </filter>
+</svg>
