@@ -171,3 +171,5 @@ dialog img { width: auto; height: auto; max-height: 68dvh; }
   .header-inner { min-height: 60px; }
   .viewer-head span { font-size: .9rem; }
 }
+
+.project-description li::marker { content: '–  '; }
